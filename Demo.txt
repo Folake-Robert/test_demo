@@ -1,1 +1,4 @@
 Hello, starting my git learning
+Name: Robert Folake
+address: Ikorodu Lagos
+DOB: Jan 22, 1999
